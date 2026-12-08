@@ -1,0 +1,19 @@
+%----------HEADING----------%
+% Public build: EPFL email only. A local, untracked private.tex can define
+% \cvphone and \cvemail to produce the full version (see README).
+\IfFileExists{private.tex}{\input{private.tex}}{}
+\providecommand{\cvemail}{charles.mercier@epfl.ch}
+\noindent
+\begin{minipage}[t]{0.75\textwidth}
+    \textbf{\Huge \scshape Charles Mercier}\\[0.2cm]
+    \small MSc Data Science, EPFL \textbullet{} LLM agents and evaluation on small, messy real-world data\\[0.2cm]
+    \small \ifdefined\cvphone \cvphone \quad\fi
+    \href{mailto:\cvemail}{\underline{\cvemail}}\\[2pt]%
+    \href{https://www.linkedin.com/in/charles-mercier7}{\underline{linkedin.com/in/charles-mercier7}} \quad
+    \href{https://github.com/MercierCharles}{ \underline{github.com/MercierCharles}}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.22\textwidth}
+    \vspace{-1.2cm}
+    \hfill \includegraphics[width=2.8cm]{linkedin.jpeg}
+\end{minipage}

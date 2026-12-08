@@ -1,0 +1,26 @@
+%-----------PROJECTS-----------%
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+    {\textbf{Amnesia, \underline{3rd place}, Mistral $\times$ ClickHouse hackathon} $|$ \emph{Mistral, ClickHouse, Langfuse}} {Dec 2026}
+    \resumeItemListStart
+        \resumeItem{First hackathon, team of 5, one day: Timestral forecasts stockouts, Mistral agents propose transfers and orders, \textbf{a human signs every action}. My part: ClickHouse store simulation, Langfuse cost and rule tracing, Next.js UI.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{DeepSeek-style MoE + MLA Decision Model} $|$ \emph{PyTorch}} {}
+    \resumeItemListStart
+        \resumeItem{Implemented Multi-head Latent Attention (low-rank KV compression, decoupled RoPE), fine-grained MoE (shared + routed experts, aux-loss-free balancing) and PonderNet adaptive halting.}
+        \resumeItem{Without pretraining the model sits \textbf{at chance}; on a frozen 149M ModernBERT, training only my heads beats a 150M baseline on \textbf{CRUXEval (+24 pts)} and \textbf{ANLI (+4 pts)}.}
+        \resumeItem{Conformal-prediction guardrail: \textbf{85\% autonomous decisions, 0 errors} at 95\% target coverage (in-distribution).}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\textbf{MCoT Extension for 4M (Bachelor project, team of 3)} $|$ \emph{PyTorch, FSDP, Multimodal AI}} {}
+    \resumeItemListStart
+        \resumeItem{4-stage reasoning wrapper (Plan, Act, Reflect, Correct) and ActPlan dataset (\textbf{28k images}).}
+        \resumeItem{FSDP fine-tuning of 4M-21-XL on 400k VQA questions: \textbf{negative result}, the model ignores the query.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd

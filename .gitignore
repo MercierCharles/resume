@@ -1,0 +1,10 @@
+private.tex
+build/
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+.DS_Store
